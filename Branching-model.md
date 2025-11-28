@@ -10,4 +10,4 @@
 
 - **Hotfix branches:** when a hotfix has to take place, a branch for this is made titled "hotfix/hotfix-name", in which the issue is resolved. Hotfixes will only take place and be merged on the development branch, if the hotfix is essential to the development of a feature, it should be pulled into that feature after it has been fixed in the development branch. by fixing all issues of the versions of the development branch that are being merged into release, hotfixes won't have to take place on the release or main branches.
 
-<img width="1230" height="737" alt="image" src="https://github.com/user-attachments/assets/6d61d401-98ec-41f8-9235-312686cf1d24" />
+<img width="1230" height="500" alt="image" src="https://github.com/user-attachments/assets/6d61d401-98ec-41f8-9235-312686cf1d24" />
